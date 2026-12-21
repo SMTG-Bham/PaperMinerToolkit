@@ -100,6 +100,9 @@ pmt search "Lithium solid electrolyte" papers.db --source biorxiv --count 100
 pmt search "Lithium solid electrolyte" papers.db --source chemrxiv --count 100
 ```
 
+CORE search pages that fail are asked for again at half the size, down to 25 records, before the
+search gives up; a cold 100-record page has taken over a minute.
+
 Repeat `--source` to search a subset of providers in one recorded invocation:
 
 ```bash
